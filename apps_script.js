@@ -283,7 +283,7 @@ leadForm.addEventListener('submit', async (e) => {
     
     try {
         // Send to Google Apps Script
-        const response = await fetch('https://script.google.com/macros/s/AKfycbyPessQeD4PqRRSO6xEa6p-qG5nOfrkYdrVkfgveo3-aTY2Xw-32OatnzhuMUnrTU_S/exec', {
+        const response = await fetch('https://script.google.com/macros/s/AKfycbwbMhQ1V-qfHLHKBbL0ohVkhu4St_trLo4xX3v4yo4OoCGW_t5kjWIfWVv9jnyP3_I_/exec', {
             method: 'POST',
             mode: 'no-cors',
             headers: {
