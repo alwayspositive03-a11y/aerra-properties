@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Details | Aerra Properties</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project-details.css">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="brand">
+                <img src="lol.png" alt="Aerra Properties" class="logo">
+                <div class="brand-text">
+                    <h1>Aerra Properties</h1>
+                    <p>Your Gateway to Luxury Living</p>
+                </div>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#tools">Tools</a>
+                <a href="index.html#insights">Insights</a>
+                <a href="index.html#enquire">Contact</a>
+                <a href="tel:+917009781399" class="call-btn">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+<main class="detail-container">
+
+    <!-- Project Heading -->
+    <section class="detail-heading">
+        <div>
+            <span class="project-tag">PREMIUM RESIDENTIAL</span>
+            <h1 id="project-title">Project Name</h1>
+            <p id="project-location"></p>
+            <p id="project-developer"></p>
+        </div>
+
+        <div class="heading-price">
+            <span>STARTING FROM</span>
+            <h2 id="project-price"></h2>
+        </div>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="detail-gallery">
+        <div class="gallery-main">
+            <img id="main-image" src="" alt="Project image">
+        </div>
+
+        <div class="gallery-side">
+            <img id="gallery-image-2" src="" alt="Project view">
+            <img id="gallery-image-3" src="" alt="Project view">
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="detail-layout">
+
+        <div class="detail-main">
+
+            <!-- Overview -->
+            <section class="detail-section">
+                <h2>Project Overview</h2>
+                <p id="project-description"></p>
+            </section>
+
+            <!-- Specifications -->
+            <section class="detail-section">
+                <h2>Project Specifications</h2>
+
+                <div class="spec-grid">
+                    <div class="spec-item">
+                        <span>Developer</span>
+                        <strong id="spec-developer"></strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Location</span>
+                        <strong id="spec-location"></strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Property Type</span>
+                        <strong id="spec-type">Residential</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Price</span>
+                        <strong id="spec-price"></strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Highlights -->
+            <section class="detail-section">
+                <h2>Key Highlights</h2>
+                <ul id="project-highlights" class="highlight-list"></ul>
+            </section>
+
+            <!-- Configurations -->
+            <section class="detail-section">
+                <h2>Configurations & Pricing</h2>
+                <div id="project-configurations" class="config-grid"></div>
+            </section>
+
+            <!-- Amenities -->
+            <section class="detail-section">
+                <h2>Project Amenities</h2>
+                <div id="project-amenities" class="amenities-grid"></div>
+            </section>
+
+        </div>
+
+        <!-- Enquiry Sidebar -->
+        <aside class="enquiry-sidebar">
+            <span>INTERESTED IN THIS PROJECT?</span>
+
+            <h3>Get Project Details</h3>
+
+            <p>Connect with our property experts for pricing,
+               availability and site visits.</p>
+
+            
+            <form id="enquiry-form">
+
+                <!-- Automatically populated project name -->
+                <input
+                    type="hidden"
+                    id="enquiry-project"
+                    name="project"
+                >
+
+                <input
+                    type="text"
+                    id="enquiry-name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="enquiry-phone"
+                    name="phone"
+                    placeholder="Mobile Number"
+                    maxlength="10"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="enquiry-email"
+                    name="email"
+                    placeholder="Email Address"
+                >
+
+                <textarea
+                    id="enquiry-message"
+                    name="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit" id="enquiry-submit">
+                    Submit Enquiry
+                </button>
+
+                <p id="form-message" class="form-message"></p>
+
+            </form>
+
+            <p id="form-message"></p>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="detail-footer">
+    <p>© 2026 Aerra Properties. All Rights Reserved.</p>
+</footer>
+
+<script src="project-details.js"></script>
+
+</body>
+</html>

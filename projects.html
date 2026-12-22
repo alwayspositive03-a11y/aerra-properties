@@ -1,0 +1,286 @@
+<!-- projects.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Aerra Properties</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="brand">
+                <img src="lol.png" alt="Aerra Properties" class="logo">
+                <div class="brand-text">
+                    <h1>Aerra Properties</h1>
+                    <p>Your Gateway to Luxury Living</p>
+                </div>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#tools">Tools</a>
+                <a href="index.html#insights">Insights</a>
+                <a href="index.html#enquire">Contact</a>
+                <a href="tel:+917009781399" class="call-btn">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <body>
+        <!-- ==================== FEATURED PROJECTS ==================== -->
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Gurugram's Projects</h2>
+                <p class="section-subtitle">Curated selection of Gurgaon's finest residential developments</p>
+
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="luxury">Ultra Luxury</button>
+                    <button class="filter-btn" data-filter="premium">Premium</button>
+                    <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+                </div>
+
+                <!-- PROJECTS WILL BE SHOWN HERE -->
+            <div class="grid" id="projectGrid">
+                <!-- PROJECT 1 -->
+                 <a href="project-details.html?project=oberoi-360-north" class="project-card">
+                    <div class="card" data-category="luxury">
+                        <img src="images/360_west.png" loading="lazy" alt="Oberoi 360 North">
+                        <div class="card-content">
+                            <h3>Oberoi 360 North</h3>
+                            <p><strong>Location:</strong> Sector 58, Gurgaon</p>
+                            <p><strong>Developer:</strong> Oberoi Realty</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 2 -->
+                <a href="project-details.html?project=elan-the-presidential" class="project-card">
+                    <div class="card" data-category="luxury">
+                        <img src="images/elan-the-presidential.jpg" loading="lazy" alt="Elan The Presidential">
+                        <div class="card-content">
+                            <h3>Elan The Presidential</h3>
+                            <p><strong>Location:</strong> DXP Sector 106, Gurgaon</p>
+                            <p><strong>Developer:</strong> Elan Limited</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 3 -->
+                <a href="project-details.html?project=tonino-lamborghini" class="project-card">
+                    <div class="card" data-category="luxury">
+                        <img src="images/tonino-lambo.png" loading="lazy" alt="Tonino Lamborghini Residences">
+                        <div class="card-content">
+                            <h3>Tonino Lamborghini Residences</h3>
+                            <p><strong>Location:</strong> Sector 71 (SPR), Gurgaon</p>
+                            <p><strong>Developer:</strong> Signature Global</p>
+                            <div class="price">₹4.49 Cr Onwards</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 4 -->
+                <a href="project-details.html?project=dlf-privana-west" class="project-card">
+                    <div class="card" data-category="premium">
+                        <img src="images/dlf-privana-west.jpg" loading="lazy" alt="DLF Privana West">
+                        <div class="card-content">
+                            <h3>DLF Privana West</h3>
+                            <p><strong>Location:</strong> Sector 76, Gurgaon</p>
+                            <p><strong>Developer:</strong> DLF Limited</p>
+                        <div class="price">On Request</div>
+                        <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                            Know More
+                        </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 5 -->
+                <a href="project-details.html?project=west-in-residences" class="project-card">
+                    <div class="card" data-category="premium">
+                        <img src="images/westin-residences.jpeg" loading="lazy" alt="Westin Residences">
+                        <div class="card-content">
+                            <h3>Westin Residences</h3>
+                            <p><strong>Location:</strong> Sector 103, Gurgaon</p>
+                            <p><strong>Developer:</strong> Whiteland</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 6 -->
+                <a href="project-details.html?project=smartworld-one-dxp" class="project-card">
+                    <div class="card" data-category="premium">
+                        <img src="images/smart-world-one-dxp.jpg" loading="lazy" alt="SmartWorld One DXP">
+                        <div class="card-content">
+                            <h3>SmartWorld One DXP</h3>
+                            <p><strong>Location:</strong> Sector 113, Gurgaon</p>
+                            <p><strong>Developer:</strong> SmartWorld Developers</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 7 -->
+                <a href="project-details.html?project=m3m-altitude" class="project-card">
+                    <div class="card" data-category="premium">
+                        <img src="images/m3m-altitude.jpg" loading="lazy" alt="M3M Altitude">
+                        <div class="card-content">
+                            <h3>M3M Altitude</h3>
+                            <p><strong>Location:</strong> Sector 65, Gurgaon</p>
+                            <p><strong>Developer:</strong> M3M India</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 8 -->
+                <a href="project-details.html?project=signature-global-titanium" class="project-card">
+                    <div class="card" data-category="premium">
+                        <img src="images/signature-titanium.jpg" loading="lazy" alt="Signature Global Titanium SPR">
+                        <div class="card-content">
+                            <h3>Signature Global Titanium SPR</h3>
+                            <p><strong>Location:</strong> Sector 71, Gurgaon</p>
+                            <p><strong>Developer:</strong> Signature Global</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PROJECT 9 -->
+                <a href="project-details.html?project=prestige-gurgaon-92" class="project-card">
+                    <div class="card" data-category="upcoming">
+                        <img src="images/upcoming-simbol.jpeg" loading="lazy" alt="Prestige Gurgaon 92">
+                        <div class="card-content">
+                            <h3>Prestige Gurgaon 92</h3>
+                            <p><strong>Location:</strong> Sector 62, Gurgaon</p>
+                            <p><strong>Developer:</strong> Prestige Group</p>
+                            <div class="price">On Request</div>
+                            <button class="enquire-btn" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">
+                                Know More
+                            </button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+                
+            </div>
+        </section>
+    </body>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="lol.png" alt="Aerra Properties" class="footer-logo">
+                    <h3>Aerra Properties</h3>
+                    <p>Your trusted partner for luxury real estate in Gurgaon.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/aerra_properties" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/aerraproperties" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.linkedin.com/company/aerraproperties" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/917009781399" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#tools">Tools</a></li>
+                        <li><a href="index.html#enquire">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="emi-calculator.html">EMI Calculator</a></li>
+                        <li><a href="loan-comparison.html">Loan Comparison</a></li>
+                        <li><a href="project-comparison.html">Project Comparison</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+917009781399">+91 7009781399</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@aerraproperties.com">info@aerraproperties.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aerra Properties. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- FILTER FUNCTIONALITY -->
+    <script>
+    // Project filter functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filterValue = this.getAttribute('data-filter');
+                
+                projectCards.forEach(card => {
+                    if (filterValue === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        const category = card.getAttribute('data-category');
+                        if (category === filterValue) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+    });
+    </script>
+
+</body>
+</html>
